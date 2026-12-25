@@ -14,14 +14,13 @@ There is no test suite or linter configured.
 
 ## Architecture
 
-This is a **Vite + React 19 SPA** called "Luxe Commerce" — a fully client-side e-commerce frontend with no backend. Despite the repo name and `app/layout.tsx` from a v0 scaffold, **Next.js is not used**. The actual application lives entirely under `src/`.
+This is a **Vite + React 19 SPA** called "Luxe Commerce" — a fully client-side e-commerce frontend with no backend. **Next.js is not used**. The actual application lives entirely under `src/`.
 
-### Dual directory situation
+### Directories
 
 | Directory | Purpose |
 |-----------|---------|
 | `src/` | The live application (Vite entry: `src/main.tsx`) |
-| `app/` | Unused Next.js shell left from v0 scaffold — ignore |
 | `components/ui/` | shadcn/ui components (root-level, referenced by `components.json`) |
 | `src/components/` | App-specific components |
 

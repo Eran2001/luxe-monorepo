@@ -15,6 +15,7 @@ import Auth from './pages/Auth';
 import Profile from './pages/Profile';
 import Search from './pages/Search';
 import NotFound from './pages/NotFound';
+import { Toaster } from 'sonner';
 
 function App() {
   return (
@@ -41,6 +42,7 @@ function App() {
                   </Routes>
                 </main>
                 <Footer />
+                <Toaster position="top-right" richColors />
               </div>
             </WishlistProvider>
           </CartProvider>
